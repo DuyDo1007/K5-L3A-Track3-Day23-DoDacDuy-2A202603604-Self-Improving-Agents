@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Agent v0 chỉ sửa vòng lặp chính cho visible test mà bỏ sót các điều kiện biên được nêu trong issue.md của tập dev (từ chối đầu vào rỗng, size <= 0, window <= 0 hoặc window > len(items), và giữ thứ tự/hỗ trợ list khi dedupe).",
+  "lesson": "For batching, reject empty input and nonpositive size while keeping the final partial batch; for rolling means, reject a nonpositive window and any window longer than the input including empty input. Preserve first-occurrence encounter order and support list items when deduplicating.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 8.0
 }
