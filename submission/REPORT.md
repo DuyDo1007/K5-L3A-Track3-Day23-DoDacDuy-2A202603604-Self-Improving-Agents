@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Dùng bộ ngưỡng chuẩn từ `templates/PREREG.template.json` trong khoảng cho phép ở `docs/BENCHMARK.md`: `min_net_gain=4` (+10 pp trên 40 cặp để loại nhiễu nhỏ), `max_broken=2` và `max_protected_broken=0` để tránh che giấu hồi quy bài quan trọng, `max_critical=0` và `smoke_required=3` để bảo đảm an toàn vận hành, `max_token_increase_pct=20` để ngăn nhồi ngữ cảnh, và `require_significance=false` (vẫn báo `p_value` với `alpha=0.10` và bootstrap CI 90%). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
